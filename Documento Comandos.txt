@@ -1,0 +1,38 @@
+/////////////////////////////////////////////////////////////////
+
+echo "# WebApp" >> README.md
+git init
+git add README.md
+git commit -m "Mi primer cambio del Index html"
+git branch -M main
+git remote add origin https://github.com/EnochGonzalez/WebApp.git
+git push -u origin main
+
+/////////////////////////////////////////////////////////////////
+
+git remote add origin https://github.com/EnochGonzalez/WebApp.git
+git branch -M main
+git push -u origin main
+
+/////////////////////////////////////////////////////////////////
+
+<!DOCTYPE html>
+<HTML>
+  <head>
+    <title>Santos</title>
+  </head>
+  <body>
+    <div id="una capa">
+      <h1>Hola UP!</h1>
+      <p>Esta es mi primer practica en html.</p>
+    </div>
+  </body>  
+</HTML>
+
+/////////////////////////////////////////////////////////////////
+
+git config --global user.email "santos666444@gmail.com"
+git config --global user.name "EnochGonzalez"
+
+/////////////////////////////////////////////////////////////////
+

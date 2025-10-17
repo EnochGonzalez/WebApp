@@ -1,0 +1,17 @@
+/////////////////////////////////////////////////////////////////
+
+echo "# WebApp" >> README.md
+git init
+git add README.md
+git commit -m "Mi primer cambio del Index html"
+git branch -M main
+git remote add origin https://github.com/EnochGonzalez/WebApp.git
+git push -u origin main
+
+/////////////////////////////////////////////////////////////////
+
+git remote add origin https://github.com/EnochGonzalez/WebApp.git
+git branch -M main
+git push -u origin main
+
+/////////////////////////////////////////////////////////////////
